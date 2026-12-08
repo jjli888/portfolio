@@ -56,7 +56,7 @@ Discharge temperature estimate. At 55°C, the Superheated Vapor
  Interpolating at 13.0 bar: h(55°C) = 398.3 + [(13.023 − 13)/(14 − 13)](395.8 − 398.3) = 398.2425 kJ/kg
 50°C saturated vapor enthalpy as the lower endpoint at this pressure: T₂ ≈ 50 + (55 − 50)(395.9433 − 391.98)/(398.2425 − 391.98) = 53.16°C
 
-/assets/images/State_table.png
+![R-1234yf thermodynamic state table]({{ '/assets/images/State_table.png' | relative_url }}) 
 
 R-1234fy perfromance 
 /assets/images/R1234fy_performance.png
