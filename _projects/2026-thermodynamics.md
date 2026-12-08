@@ -63,7 +63,8 @@ Discharge temperature estimate. At 55°C, the Superheated Vapor
 
 Comaprsion with R-134a baseline 
 Percent change is 100 × (R-1234yf value − R-134a baseline) / R-134a baseline. 
-/assets/images/compare.png
+![Performance comparison table for R-134a and R-1234yf]({{ '/assets/images/compare.png' | relative_url }})
+
 
 R-1234yf absorbs about 25% less heat per kilogram in the evaporator, so it takes about 34% more mass flow to deliver 6.50 kW. Its smaller suction specific volume partly offsets that increase. The resulting inlet volumetric flow rises by 14.58%.
 
