@@ -1,13 +1,13 @@
 ---
 layout: project
-title: Automotive A/C Refrigerant Conversion
+title: Automotive A/C Refrigerant Conversion 
 description: Comparing compressor sizing and cooling performance for R-134a and R-1234yf at the same cooling load.
 technologies:
   - Thermodynamics
   - Vapor-Compression refrigeration 
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/function-graph.png
-imagealt: R-1234yf requires 33.6% more mass flow and 14.6% more inlet volume flow, while cooling COP drops 9.5%.
+image: /assets/images/HW-image.png
+imagealt: Cover image for the automotive A/C refrigerant conversion project
 ---
 
 As part of a class project we had to evalaute whether an automotive air-conditioning system could deliver the same 6.50 kW of cooling after switching from R-134a to R-1234yf. The analysis held the evaporating and condensing temperatures at 5°C and 50°C, respectively. It assumed steady flow, negligible line pressure losses and kinetic and potential energy changes, saturated vapor at the compressor inlet, saturated liquid at the condenser outlet, isenthalpic throttling, and 75% compressor isentropic efficiency.
