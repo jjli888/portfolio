@@ -17,8 +17,8 @@ One or two sentences: what you are studying, and what you are looking for next.
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  *Bachelor of Science in Mechanical Engineering*  
+  Graduation: May, 2029
 
 ---
 
