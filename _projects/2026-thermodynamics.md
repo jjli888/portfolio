@@ -58,8 +58,8 @@ Discharge temperature estimate. At 55°C, the Superheated Vapor
 
 ![R-1234yf thermodynamic state table]({{ '/assets/images/State_table.png' | relative_url }}) 
 
-R-1234fy perfromance 
-/assets/images/R1234fy_performance.png
+![R-1234yf performance calculations]({{ '/assets/images/R1234fy_performance.png' | relative_url }})
+
 
 Comaprsion with R-134a baseline 
 Percent change is 100 × (R-1234yf value − R-134a baseline) / R-134a baseline. 
